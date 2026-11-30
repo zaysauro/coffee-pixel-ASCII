@@ -5,10 +5,11 @@ A browser-based creative editor for pixel art and ASCII experiments. Built as th
 ## Features
 - Pixel canvas with brush, eraser, fill and color picker tools.
 - Adjustable canvas presets, brush diameter, opacity, zoom and pixel grid.
-- Starter artwork, image import and undo/redo history.
+- Starter artwork, image import, transparent erasing and undo/redo history.
+- Automatic local browser saving with session recovery. Artwork stays in the browser's local storage and is never uploaded.
 - Live ASCII conversion with density, contrast, character ramps and color-aware source workflow.
 - Export pixel art as PNG or SVG; export ASCII as TXT or copy to clipboard.
-- Runs locally in the browser. Imported images are processed client-side and are not uploaded.
+- Runs locally in the browser. Imported images are processed client-side and are not uploaded. Clearing browser site data also clears the locally saved artwork.
 
 ## Run
 Open `index.html` in a modern browser, or serve this directory:
